@@ -84,7 +84,7 @@ export default function WelcomeScreen() {
       >
         <View style={styles.hero}>
           <LoopMark size={56} fill={0.6} />
-          <Text style={styles.kicker}>LENDLOOP</Text>
+          <Text style={styles.kicker}>HEATSHIELD</Text>
           <Text style={styles.display}>Beat the heat, on schedule.</Text>
           <Text style={styles.intro}>
             HeatShield helps outdoor workers, farmers, delivery riders and anyone in the sun plan shade breaks and water before heat illness strikes, with an hourly heat timeline and a plain words AI coach.
